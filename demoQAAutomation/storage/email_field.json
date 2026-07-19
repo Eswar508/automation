@@ -1,0 +1,107 @@
+[
+      {
+         "scenario": "Invalid Format",
+         "data": {
+            "firstName": "InvalidEmail",
+            "lastName": "Tester",
+            "userEmail": "wrong.email@com",
+            "gender": "1",
+            "userNumber": "9876543210",
+            "dateOfBirthInput": "10 Jan 1995",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Error Test 1",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Missing Domain",
+         "data": {
+            "firstName": "MissingDomain",
+            "lastName": "Tester",
+            "userEmail": "user@.com",
+            "gender": "2",
+            "userNumber": "9876543211",
+            "dateOfBirthInput": "11 Feb 1996",
+            "subjectsInput": [
+               "Physics"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Error Test 2",
+            "state": "Haryana",
+            "city": "Karnal"
+         },
+         "status": false
+      },
+      {
+         "scenario": "No At Symbol",
+         "data": {
+            "firstName": "NoAtSymbol",
+            "lastName": "Tester",
+            "userEmail": "noatemail.com",
+            "gender": "1",
+            "userNumber": "9111222333",
+            "dateOfBirthInput": "12 Dec 1990",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Street 1",
+            "state": "Haryana",
+            "city": "Karnal"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Whitespace Only",
+         "data": {
+            "firstName": "Whitespace",
+            "lastName": "Tester",
+            "userEmail": "   ",
+            "gender": "2",
+            "userNumber": "9666777888",
+            "dateOfBirthInput": "01 Jan 1990",
+            "subjectsInput": [
+               "Biology"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Space Test",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      },
+      {
+         "scenario": "XSS Payload",
+         "data": {
+            "firstName": "XSS_Payload",
+            "lastName": "Tester",
+            "userEmail": "<script>alert(1)</script>",
+            "gender": "1",
+            "userNumber": "9777777777",
+            "dateOfBirthInput": "19 Sep 1991",
+            "subjectsInput": [
+               "Biology"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Security Test 2",
+            "state": "Uttar Pradesh",
+            "city": "agra"
+         },
+         "status": false
+      }
+   ]

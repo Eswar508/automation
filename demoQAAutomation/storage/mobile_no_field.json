@@ -1,0 +1,86 @@
+[
+      {
+         "scenario": "Short Number",
+         "data": {
+            "firstName": "ShortMobile",
+            "lastName": "Tester",
+            "userEmail": "test1@mail.com",
+            "gender": "1",
+            "userNumber": "12345",
+            "dateOfBirthInput": "12 Mar 1997",
+            "subjectsInput": [
+               "Biology"
+            ],
+            "hobbies": [
+               "3"
+            ],
+            "currentAddress": "Mobile Test 1",
+            "state": "NCR",
+            "city": "Delhi"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Long Number",
+         "data": {
+            "firstName": "LongMobile",
+            "lastName": "Tester",
+            "userEmail": "test2@mail.com",
+            "gender": "2",
+            "userNumber": "123456789012",
+            "dateOfBirthInput": "13 Apr 1998",
+            "subjectsInput": [
+               "Chemistry"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Mobile Test 2",
+            "state": "Uttar Pradesh",
+            "city": "agra"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Alpha Characters",
+         "data": {
+            "firstName": "AlphaMobile",
+            "lastName": "Tester",
+            "userEmail": "test3@mail.com",
+            "gender": "1",
+            "userNumber": "98765ABCDE",
+            "dateOfBirthInput": "14 May 1999",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Mobile Test 3",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Zero Prefix",
+         "data": {
+            "firstName": "ZeroPrefix",
+            "lastName": "Tester",
+            "userEmail": "test@mail.com",
+            "gender": "2",
+            "userNumber": "0888888888",
+            "dateOfBirthInput": "15 May 1995",
+            "subjectsInput": [
+               "Physics"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Street 2",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      }
+   ]

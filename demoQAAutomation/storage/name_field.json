@@ -1,0 +1,86 @@
+ [
+      {
+         "scenario": "Unicode Characters",
+         "data": {
+            "firstName": "UnicodeName",
+            "lastName": "yogi",
+            "userEmail": "hindi@mail.com",
+            "gender": "1",
+            "userNumber": "9333333333",
+            "dateOfBirthInput": "16 Jul 2001",
+            "subjectsInput": [
+               "Biology"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Unicode Test",
+            "state": "Uttar Pradesh",
+            "city": "agra"
+         },
+         "status": true
+      },
+      {
+         "scenario": "Max Character Length",
+         "data": {
+            "firstName": "MaxChar",
+            "lastName": "AAAAAAAAAAAAAAAAAAAA",
+            "userEmail": "long@mail.com",
+            "gender": "2",
+            "userNumber": "9111111111",
+            "dateOfBirthInput": "20 Oct 1992",
+            "subjectsInput": [
+               "Chemistry"
+            ],
+            "hobbies": [
+               "3"
+            ],
+            "currentAddress": "Boundary Test",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": true
+      },
+      {
+         "scenario": "SQL Injection",
+         "data": {
+            "firstName": "SQL_Injection",
+            "lastName": "Tester",
+            "userEmail": "' OR 1=1 --",
+            "gender": "2",
+            "userNumber": "9666666666",
+            "dateOfBirthInput": "18 Aug 1990",
+            "subjectsInput": [
+               "Physics"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Security Test",
+            "state": "NCR",
+            "city": "Delhi"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Missing First Name",
+         "data": {
+            "firstName": "NoFirstName",
+            "lastName": "Tester",
+            "userEmail": "noname@mail.com",
+            "gender": "1",
+            "userNumber": "9555666777",
+            "dateOfBirthInput": "01 Jan 1990",
+            "subjectsInput": [
+               "Physics"
+            ],
+            "hobbies": [
+               "3"
+            ],
+            "currentAddress": "Missing Name",
+            "state": "Haryana",
+            "city": "Karnal"
+         },
+         "status": false
+      }
+   ]

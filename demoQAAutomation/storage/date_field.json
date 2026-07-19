@@ -1,0 +1,107 @@
+[
+      {
+         "scenario": "Leap Year",
+         "data": {
+            "firstName": "LeapYear",
+            "lastName": "Tester",
+            "userEmail": "leap@mail.com",
+            "gender": "1",
+            "userNumber": "9555555555",
+            "dateOfBirthInput": "29 Feb 2000",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "3"
+            ],
+            "currentAddress": "Date Test 2",
+            "state": "Haryana",
+            "city": "Karnal"
+         },
+         "status": true
+      },
+      {
+         "scenario": "Minimum Age Boundary",
+         "data": {
+            "firstName": "MinimumAge",
+            "lastName": "Tester",
+            "userEmail": "young@mail.com",
+            "gender": "1",
+            "userNumber": "9222333444",
+            "dateOfBirthInput": "01 Jan 2018",
+            "subjectsInput": [
+               "Biology"
+            ],
+            "hobbies": [
+               "3"
+            ],
+            "currentAddress": "School Zone",
+            "state": "NCR",
+            "city": "Delhi"
+         },
+         "status": true
+      },
+      {
+         "scenario": "Maximum Age Boundary",
+         "data": {
+            "firstName": "MaximumAge",
+            "lastName": "Tester",
+            "userEmail": "senior@mail.com",
+            "gender": "2",
+            "userNumber": "9333444555",
+            "dateOfBirthInput": "01 Jan 1900",
+            "subjectsInput": [
+               "Chemistry"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "Old Town",
+            "state": "Uttar Pradesh",
+            "city": "agra"
+         },
+         "status": true
+      },
+      {
+         "scenario": "Extreme Past Date",
+         "data": {
+            "firstName": "PastDate",
+            "lastName": "Tester",
+            "userEmail": "past@mail.com",
+            "gender": "2",
+            "userNumber": "9444444444",
+            "dateOfBirthInput": "01 Jan 1799",
+            "subjectsInput": [
+               "Chemistry"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Date Test 1",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Future Date",
+         "data": {
+            "firstName": "FutureDate",
+            "lastName": "Tester",
+            "userEmail": "future@mail.com",
+            "gender": "2",
+            "userNumber": "9444444444",
+            "dateOfBirthInput": "01 Jan 2040",
+            "subjectsInput": [
+               "Chemistry"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Date Test 1",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": false
+      }
+   ]

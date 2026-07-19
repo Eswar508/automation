@@ -1,0 +1,27 @@
+[
+     {
+         "scenario": "multiple hobbies",
+         "data": {
+            "firstName": "varma",
+            "lastName": "koushik",
+            "userEmail": "varma.kush@example.com",
+            "gender": "1",
+            "userNumber": "1234567899",
+            "dateOfBirthInput": "09 Aug 2004",
+            "subjectsInput": [
+               "Maths",
+               "Physics",
+               "English"
+            ],
+            "hobbies": [
+               "1",
+               "2",
+               "3"
+            ],
+            "currentAddress": "123 Main street",
+            "state": "Rajasthan",
+            "city": "jaipur"
+         },
+         "status": true
+      }
+]

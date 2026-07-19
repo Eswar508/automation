@@ -1,0 +1,44 @@
+ [
+      {
+         "scenario": "Path Traversal",
+         "data": {
+            "firstName": "PathTraversal",
+            "lastName": "Tester",
+            "userEmail": "../../../etc/passwd",
+            "gender": "3",
+            "userNumber": "9444555666",
+            "dateOfBirthInput": "01 Jan 1990",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "2"
+            ],
+            "currentAddress": "Linux Root",
+            "state": "NCR",
+            "city": "Delhi"
+         },
+         "status": false
+      },
+      {
+         "scenario": "Empty Field",
+         "data": {
+            "firstName": "EmptyAddress",
+            "lastName": "Tester",
+            "userEmail": "empty@mail.com",
+            "gender": "1",
+            "userNumber": "9000000000",
+            "dateOfBirthInput": "21 Nov 1993",
+            "subjectsInput": [
+               "Maths"
+            ],
+            "hobbies": [
+               "1"
+            ],
+            "currentAddress": "",
+            "state": "Haryana",
+            "city": "Karnal"
+         },
+         "status": false
+      }
+   ]
